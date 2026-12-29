@@ -1,9 +1,9 @@
 {
-  "versionCode": 10301,
-  "versionName": "1.3.1",
-  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.3.1/FrostDrama-1.3.1.apk",
-  "sha256": "813355B281B4640D587CF6B425A9D008056CB2E772DF5D902CEEEA970ED0CB4B",
-  "size": 1185962,
+  "versionCode": 10400,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.0/FrostDrama-1.4.0.apk",
+  "sha256": "4E6E3182F36FF0F0F3E0472A357E6A1F6A9799B0B62B809C616C435C4663DFBF",
+  "size": 1145072,
   "minSdk": 24,
-  "notes": "1. 软件内升级：支持在线检查、下载、SHA-256 校验与系统安装；支持本地 APK 选择升级。\n2. 升级需要允许“安装未知应用”，安装由系统界面确认；升级完成后请重新打开霜剧。\n3. 仍无广告、无抖音商城、无听书与漫画；源码仍保存在私有仓库。"
+  "notes": "1. 视觉细节复刻：统一主色为 #FE6E2F，按参照调整页面背景、文字字号与按钮颜色；首页标题/标签/简介/观看条、剧场搜索与筛选胶囊、福利卡片与日常任务、详情页深灰底与浅灰继续按钮、播放页头顶胶囊等。\n2. 新增：首页简介展开/收起、详情页简介行内展开、我的历史“筛选｜编辑”、福利“吃饭补贴”演示条。\n3. 软件内升级完整保留；任何旧版本均可从 1.3.1 起应用内升级到本版。\n4. 仍无广告、无抖音商城、无听书与漫画；权限仍仅 INTERNET 与 REQUEST_INSTALL_PACKAGES，源码继续保存在私有仓库。"
 }
