@@ -1,9 +1,9 @@
 {
-  "versionCode": 10405,
-  "versionName": "1.4.5",
-  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.5/FrostDrama-1.4.5.apk",
-  "sha256": "678556D6890B8E3E3673A3D7793C4D09FDECA67AD43E34FB3F2AAE24A83AAC10",
+  "versionCode": 10406,
+  "versionName": "1.4.6",
+  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.6/FrostDrama-1.4.6.apk",
+  "sha256": "1ACF8DED0A5B349FDE52AC4F8C0491FE8167E87ED01407A4875C6FEDEC8C841E",
   "size": 1244626,
   "minSdk": 24,
-  "notes": "1. 按用户提供的红果右侧按钮特写，重画收藏五角星：五个外角改为圆润过渡，内凹角同样收圆，整体更饱满；不再使用尖角 Material 星。\n2. 按特写比例同步操作栏：追剧星标放大、评论/爱心配合放大，计数改为浅灰色 11sp 粗体，图标仍为白色；爱心/点赞为白色实心。\n3. 首页、播放页、相邻页预览层同步新星标；1.4.4 的红包/圆角三点评论/渐变小图标导航/签到角标与 1.4.3 的滑动过渡保持不变。"
+  "notes": "1. 按用户要求，右侧操作栏只保留收藏星标、评论、点赞；移除星标上方的红包和下方的分享（首页、播放页与相邻页预览层同步）。\n2. 移除首页顶部“剧场”入口，仅保留居中的“推荐”与搜索；底部导航的“剧场”保留。\n3. 右侧操作栏上移到遮罩之上绘制，白色图标不再被底部渐变压暗；1.4.5 圆润星标、浅灰计数，1.4.4 图标导航、1.4.3 滑动过渡保持不变。"
 }
