@@ -1,9 +1,9 @@
 {
-  "versionCode": 10401,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.1/FrostDrama-1.4.1.apk",
-  "sha256": "2BA41D64082D1FEA2A147084578AA2FE30B3B6B87B673C19E50EA052D67BFFB4",
+  "versionCode": 10402,
+  "versionName": "1.4.2",
+  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.2/FrostDrama-1.4.2.apk",
+  "sha256": "067254E8FB57ECF4A9C48CBBB41EB4FC62B6B053D2ED9154B2924F103C53BB2E",
   "size": 1145072,
   "minSdk": 24,
-  "notes": "1. 按要求删除“每日看剧 1 分钟任务”：福利页入口/进度/已完成状态、播放页按秒计时与满 60 秒自动发 20 金币的逻辑，以及相关偏好键一并移除。\n2. 保留“看短剧得福利”卡片、红包档位、签到、预约、吃饭补贴、邀请有礼和金币解锁；金币仍为本地演示数据。\n3. 1.3.1 及之后的版本可直接在应用内升级到本版；1.2.0 及更早版本需一次性安装 1.3.1。\n4. 仍无广告、无抖音商城、无听书与漫画；权限仍仅 INTERNET 与 REQUEST_INSTALL_PACKAGES，源码继续保存在私有仓库。"
+  "notes": "1. 按要求移除剧场类型“小说”：剧场顶部类型只剩 找剧/社区/漫剧/电影/电视剧；“找剧”只展示短剧，剧场的筛选分类也只基于短剧。\n2. 搜索页移除已失效的“全部短剧/全部小说”快捷入口（仍可直接搜索短剧与小说，阅读功能保持）。\n3. 保留上版删除的“每日看剧 1 分钟任务”结果，签到/预约/吃饭补贴/邀请有礼/金币解锁不变。\n4. 仍无广告、无抖音商城、无听书与漫画；权限仍仅 INTERNET 与 REQUEST_INSTALL_PACKAGES；1.2.0 及更早版本需一次性安装 1.3.1，1.3.x/1.4.x 可应用内升级。"
 }
