@@ -1,9 +1,9 @@
 {
-  "versionCode": 10404,
-  "versionName": "1.4.4",
-  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.4/FrostDrama-1.4.4.apk",
-  "sha256": "23CD30442810A2E2AE4A707316FE26408DE77B583EB5C01422DF020CD67ECCD7",
+  "versionCode": 10405,
+  "versionName": "1.4.5",
+  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.5/FrostDrama-1.4.5.apk",
+  "sha256": "678556D6890B8E3E3673A3D7793C4D09FDECA67AD43E34FB3F2AAE24A83AAC10",
   "size": 1244626,
   "minSdk": 24,
-  "notes": "1. 右侧操作栏按红果实机重做：红包图标替换礼盒；追剧星标改为白色实心星 + 追剧人数（如 5.4万）；评论改为圆角气泡 + 三点；爱心保持实心；计数文字加粗。\n2. 底部导航补齐图标：首页/剧场/福利/我的四枚图标 + 文字，激活态使用橙到青渐变图标与橙色文字，未激活灰色；福利“签到”角标覆盖在图标右上角；按参考移除“我的”红点。\n3. 首页与播放页、相邻页预览同步上述按钮与导航样式；1.4.3 跟手滑动/回弹/相邻页预览/锁集回弹与 1.4.1/1.4.2 的删减结果保持不变。"
+  "notes": "1. 按用户提供的红果右侧按钮特写，重画收藏五角星：五个外角改为圆润过渡，内凹角同样收圆，整体更饱满；不再使用尖角 Material 星。\n2. 按特写比例同步操作栏：追剧星标放大、评论/爱心配合放大，计数改为浅灰色 11sp 粗体，图标仍为白色；爱心/点赞为白色实心。\n3. 首页、播放页、相邻页预览层同步新星标；1.4.4 的红包/圆角三点评论/渐变小图标导航/签到角标与 1.4.3 的滑动过渡保持不变。"
 }
