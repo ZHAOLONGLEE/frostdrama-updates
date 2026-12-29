@@ -1,9 +1,9 @@
 {
-  "versionCode": 10402,
-  "versionName": "1.4.2",
-  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.2/FrostDrama-1.4.2.apk",
-  "sha256": "067254E8FB57ECF4A9C48CBBB41EB4FC62B6B053D2ED9154B2924F103C53BB2E",
-  "size": 1145072,
+  "versionCode": 10403,
+  "versionName": "1.4.3",
+  "apkUrl": "https://github.com/ZHAOLONGLEE/frostdrama-updates/releases/download/v1.4.3/FrostDrama-1.4.3.apk",
+  "sha256": "4797F030932CB6D80F81807A82535270B982A9D109C28C4EB747BE87123C5868",
+  "size": 1235682,
   "minSdk": 24,
-  "notes": "1. 按要求移除剧场类型“小说”：剧场顶部类型只剩 找剧/社区/漫剧/电影/电视剧；“找剧”只展示短剧，剧场的筛选分类也只基于短剧。\n2. 搜索页移除已失效的“全部短剧/全部小说”快捷入口（仍可直接搜索短剧与小说，阅读功能保持）。\n3. 保留上版删除的“每日看剧 1 分钟任务”结果，签到/预约/吃饭补贴/邀请有礼/金币解锁不变。\n4. 仍无广告、无抖音商城、无听书与漫画；权限仍仅 INTERNET 与 REQUEST_INSTALL_PACKAGES；1.2.0 及更早版本需一次性安装 1.3.1，1.3.x/1.4.x 可应用内升级。"
+  "notes": "1. 复刻首页上下滑动切换：手指拖动时当前页跟手位移，相邻剧目画面与叠加信息实时进入，松手按距离/速度平滑落位或回弹，不再瞬间切换。\n2. 播放页上下滑动换集同样加入跟手位移动画、相邻集预览、回弹/落位与锁集回弹提示；自动连播、选集、解锁弹窗逻辑保留。\n3. 顶部“剧场/推荐”与播放页顶部栏固定，页面主体（视频、标题/简介、右侧操作栏）整体滑动；继续使用 6 张片段预览帧做过渡。\n4. 保留 1.4.1 删除每日看剧任务、1.4.2 剧场移除小说类型的结果；仍无广告、无抖音商城、无听书与漫画，权限仍仅 INTERNET 与 REQUEST_INSTALL_PACKAGES。"
 }
